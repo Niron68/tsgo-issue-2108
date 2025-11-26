@@ -4,13 +4,15 @@
   "description": "",
   "main": "index.js",
   "scripts": {
-    "check": "tsgo --noEmit"
+    "check:tsgo": "tsgo --noEmit",
+    "check:tsc": "tsc --noEmit"
   },
   "keywords": [],
   "author": "",
   "license": "ISC",
   "dependencies": {
     "@typescript/native-preview": "7.0.0-dev.20251126.1",
-    "socket.io": "^4.8.1"
+    "socket.io": "^4.8.1",
+    "typescript": "^5.9.3"
   }
 }
